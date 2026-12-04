@@ -1,3 +1,13 @@
+# [3.0.0](https://github.com/CoCreateJS/clipboard/compare/v2.0.2...v3.0.0) (2026-12-04)
+
+
+* feat!: use camelCase identity fields ([64801f1](https://github.com/CoCreateJS/clipboard/commit/64801f15f57130744b25eade00f67744302d0461))
+
+
+### BREAKING CHANGES
+
+* Replace organization_id and user_id contracts with organizationId and userId.
+
 ## [2.0.2](https://github.com/CoCreateJS/clipboard/compare/v2.0.1...v2.0.2) (2026-11-07)
 
 
