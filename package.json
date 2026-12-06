@@ -1,16 +1,16 @@
 {
   "name": "@cocreate/clipboard",
   "version": "3.0.0",
-  "description": "A simple clipboard component in vanilla javascript. Easily configured using HTML5 data-attributes and/or JavaScript API.",
+  "description": "Declarative browser clipboard component for copying element values through HTML attributes or a JavaScript API.",
   "keywords": [
+    "javascript",
+    "browser",
     "clipboard",
-    "low-code",
-    "realtime",
-    "realtime-framework",
-    "collaboration",
-    "shared-editing",
-    "html5-framework",
-    "javascript-framework"
+    "html",
+    "declarative",
+    "dom",
+    "copy-paste",
+    "cocreatejs"
   ],
   "publishConfig": {
     "access": "public"
