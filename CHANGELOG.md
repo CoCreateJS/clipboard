@@ -1,3 +1,10 @@
+## [3.0.1](https://github.com/CoCreateJS/clipboard/compare/v3.0.0...v3.0.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* update dependencies and release automation ([e926d32](https://github.com/CoCreateJS/clipboard/commit/e926d32d9ba50e9333d4c8daf027b7f33145f1dc))
+
 # [3.0.0](https://github.com/CoCreateJS/clipboard/compare/v2.0.2...v3.0.0) (2026-12-04)
 
 
