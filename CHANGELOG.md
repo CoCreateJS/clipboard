@@ -1,3 +1,10 @@
+## [3.0.2](https://github.com/CoCreateJS/clipboard/compare/v3.0.1...v3.0.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* update CoCreate dependency ranges ([97f1989](https://github.com/CoCreateJS/clipboard/commit/97f1989354d2a4ceeb0a049951476661870ce517))
+
 ## [3.0.1](https://github.com/CoCreateJS/clipboard/compare/v3.0.0...v3.0.1) (2026-12-10)
 
 
