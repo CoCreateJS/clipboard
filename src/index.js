@@ -51,7 +51,7 @@ function initElement(element) {
 function queryClipboardElement(element) {
 	let elements = [];
 	if (element.hasAttribute("clipboard-query")) {
-		elements = queryElements({ element, prefix: "clipboard" });
+		elements = queryElements({ element, prefix: "clipboard-" });
 	} else {
 		elements = [element];
 	}
