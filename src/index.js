@@ -7,7 +7,7 @@
 
 import "@cocreate/elements";
 import { queryElements } from "@cocreate/utils";
-import Actions from "@cocreate/actions";
+import { actions as Actions } from "@cocreate/elements";
 import Observer from "@cocreate/observer";
 
 const selector = "[clipboard], [clipboard-query]";
