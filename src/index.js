@@ -5,7 +5,7 @@
  * SPDX-License-Identifier: MIT
  ********************************************************************************/
 
-import "@cocreate/element-prototype";
+import "@cocreate/elements";
 import { queryElements } from "@cocreate/utils";
 import Actions from "@cocreate/actions";
 import Observer from "@cocreate/observer";
